@@ -1,0 +1,10 @@
+# Local exports and document build artifacts
+Analisis_Bisnis_Echo_Room.docx
+Analisis_Bisnis_Echo_Room.pdf
+_build_report.py
+_report_render/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
